@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Local Business Digitalizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Local Business Digitalizer</h1>
+
+    <p class="subtitle">
+        Discover local businesses, share your experience,
+        and help businesses improve.
+    </p>
+
+
+    <!-- ================= NEARBY SHOPS ================= -->
+
+    <div class="card">
+
+        <h2>Find Nearby Shops</h2>
+
+        <p class="description">
+            Find local businesses near your current location.
+        </p>
+
+        <button onclick="findNearbyShops()">
+            Find Nearby Shops
+        </button>
+
+        <div id="locationStatus"></div>
+
+        <div id="shops"></div>
+
+    </div>
+
+
+    <!-- ================= WRITE REVIEW ================= -->
+
+    <div class="card">
+
+        <h2>Write a Review</h2>
+
+        <label for="shopId">Shop ID</label>
+
+        <input
+                type="number"
+                id="shopId"
+                value="10"
+        >
+
+
+        <label for="customerId">Customer ID</label>
+
+        <input
+                type="number"
+                id="customerId"
+                value="101"
+        >
+
+
+        <label for="rating">Rating</label>
+
+        <select id="rating">
+
+            <option value="5">
+                5 - Excellent
+            </option>
+
+            <option value="4">
+                4 - Good
+            </option>
+
+            <option value="3">
+                3 - Average
+            </option>
+
+            <option value="2">
+                2 - Poor
+            </option>
+
+            <option value="1">
+                1 - Very Poor
+            </option>
+
+        </select>
+
+
+        <label for="comment">
+            Your Review
+        </label>
+
+        <textarea
+                id="comment"
+                placeholder="Write your experience..."
+                rows="5">
+        </textarea>
+
+
+        <button onclick="submitReview()">
+            Submit Review
+        </button>
+
+
+        <div id="result"></div>
+
+    </div>
+
+
+    <!-- ================= SHOP REVIEWS ================= -->
+
+    <div class="card">
+
+        <h2>Shop Reviews</h2>
+
+        <button onclick="loadReviews()">
+            Load Reviews
+        </button>
+
+        <div id="reviews"></div>
+
+    </div>
+
+
+    <!-- ================= AI INSIGHTS ================= -->
+
+    <div class="card">
+
+        <h2>AI Business Insights</h2>
+
+        <p class="description">
+            Analyze customer reviews and get practical
+            suggestions for the business.
+        </p>
+
+        <button onclick="loadInsights()">
+            Generate AI Insights
+        </button>
+
+        <div id="insights"></div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
